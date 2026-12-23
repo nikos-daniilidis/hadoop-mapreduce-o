@@ -6,6 +6,8 @@ at the [Udacity course website](https://www.udacity.com/wiki/ud617#virtual-machi
 
 There is a corresponding blog post for a small subset of this work [here](http://nikosd.me/jekyll/update/2014/10/13/Map-Reduce:-21st-century-Lemmings.html) and [here](http://oligotropos.wordpress.com/2014/10/13/mapreduce-lemmings-in-the-21st-century/).
 
+#### December 2026: This repo is getting archived 
+
 ### Data
 
 The data on which the code runs is also available at the course website 
